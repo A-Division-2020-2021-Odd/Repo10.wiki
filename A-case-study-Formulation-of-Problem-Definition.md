@@ -1,4 +1,3 @@
-# A case study-Formulation of Problem Definition
 ### Need statement: Automatic Stamping Machine
 ### Where will the solution be used?: Small scale pharmaceutical company
 
