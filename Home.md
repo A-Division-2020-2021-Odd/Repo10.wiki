@@ -4,7 +4,7 @@ The process of stamping/printing on the objects is manual in the ABC packaging c
 ## Team Information
 |Roll.No|              Student name             |        USN     |
 |-------|---------------------------------------|----------------|
-|129|Akash  |01fe20bcv|
+|129|Akash U Chate |01fe20bme002|
 |105|Tufail Ahamad Mahabubasab Ronad|01fe20bme021|
-|144|Prithviraj|01fe20bcv|
-|154|Varun|01fe20bcv|
+|144|Prithviraj|01fe20bcv027|
+|154|Varun Hiremath|01fe20bcv029|
