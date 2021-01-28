@@ -6,4 +6,6 @@
 |2|https://www.youtube.com/watch?v=5QRKnYz4QP4|it works on gear mechanism and conveyor belt are used move the paper or object|moter,arduino|the product is used in process of stamping|
 |3|https://www.youtube.com/watch?v=xAEIDdJbFgQ|the conveyor roller is used,the movement of stamping instrument is not so large,it stamps at certain angle, energy is conserved |convoyor rollers ,stamping instrument|moters, aurdino|the product does stamping at certain angle |
 |4|https://youtu.be/ZdLs4QHct60|He used steppermotors and pcb to stamp|Stepper Motor Stepper Motor Driver Solenoid actuator|Arduino Nano ,LM7812CV ,LM7805CV DC Jack, DC Pin Terminal Blocks ,Tactile Button, Jumper Wires, Male Female Header ,Pins, Heat Sink|It first fills the ink on the stamp from stamp pad and stamps on the product and then pushes the material further |
+|5|https://nevonprojects.com/automatic-stamping-labeling-machineusing-plc/|They have used plc to detect the good product and damaged product and then stamp on the good product|DC motor ,Solenoid|Proximity Sensor, PLC ,Pneumatic, Actuator|The machineseparates damaged product and good product. The good product moves through conveyer belt for stamping.|
+
 
