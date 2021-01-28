@@ -20,7 +20,5 @@
 ### 03. Functions
 |Sl.No|List of Functions|User group|Write(Common, unique, contradictory)|
 |-----|-----------------|----------|------------------------------------|
-|01|Alert after each stamp|
-|02|Sense the bottle and stamp|
-
-
+|01|Alert after each stamp|Pharma|Common|
+|02|Sense the bottle and stamp|Pharma|Common|
