@@ -1,1 +1,10 @@
-NEED STATEMENT-The process of stamping/printing on the objects is manual in the ABC packaging company. Continuous manual stamping/printing requires lot of effort and results in fatigue. To overcome this problem, the company is in need of automatic stamping machine which can stamp company logo, company address, product details etc. on the packed products, paper/documents, boxes or bottles.
+## NEED STATEMENT-
+The process of stamping/printing on the objects is manual in the ABC packaging company. Continuous manual stamping/printing requires a lot of effort and results in fatigue. To overcome this problem, the company is in need of an automatic stamping machine that can stamp the company logo, company address, product details, etc. on packed products, paper/documents, boxes, or bottles.
+
+## Team Information
+|Roll.No|              Student name             |        USN     |
+|-------|---------------------------------------|----------------|
+|129|Akash  |01fe20bcv|
+|105|Tufail Ahamad Mahabubasab Ronad|01fe20bme021|
+|144|Prithviraj|01fe20bcv|
+|154|Varun|01fe20bcv|
