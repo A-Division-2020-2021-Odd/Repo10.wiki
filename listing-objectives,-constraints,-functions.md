@@ -17,4 +17,10 @@
 |05|The size of machine should be 2x2x2 feet|Client|Contradictory|
 |06|The price of should not exceed 10000 rupees|Client|Contradictory|
 
+### 03. Functions
+|Sl.No|List of Functions|User group|Write(Common, unique, contradictory)|
+|-----|-----------------|----------|------------------------------------|
+|01|Alert after each stamp|
+|02|Sense the bottle and stamp|
+
 
