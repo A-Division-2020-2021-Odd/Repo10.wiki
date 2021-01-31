@@ -16,21 +16,6 @@
 |7. How much can you pay for this machine?|I can pay up to ₹4000||✓||
 |8. Do you want an alert sound after each bottle is stamped?|Yes it should alert after each stamp is done|||✓|
 |9. What other feature should include in the machine?|It should sense the bottle and stamp on it correctly|||✓|
-
-### List of Objectives:
-1.  It should be durable
-1.  It should be compact
-1.  It should be safe
-
-### List of Constraints:
-1.  It should stamp 1 bottle at a time
-1.  It should stamp 100 bottles per day
-1.  It should be 1.5x1.5x1.5 feet in size
-1.  The client can pay up to ₹4000
-
-### List of Functions:
-1.  It should alert after each stamp
-1.  It should sense the bottle and stamp on it correctly
  
 ### **USER 02: Worker**
 |Question|Answer|Obj|Cons|Fun|
