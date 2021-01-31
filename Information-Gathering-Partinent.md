@@ -1,4 +1,6 @@
-
+## importance of automatic stamping  machine
+the stamping machine mainly reduces the man power to large extient in industries .even for small scale drug industries,it allows the easy handling without contect of hand on stamping instrument. it make our hand far from ink contect. stamp would be correctly stamped without any mistakes.
+## information gathered
 ---------
 |Sl.no|URL/internet Link address|Describe this solution and state working principle (DO NOT PASTE. Write in own words)|List the Mechanical components|List the Electronic components|What all does the product do? List is functions|
 |-----|-------------------------|-----------------------------------------------------|--------|-------|---------------|
