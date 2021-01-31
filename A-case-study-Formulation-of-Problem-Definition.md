@@ -29,7 +29,6 @@
 |7. For how much money do you want the machine?|For up to ₹4500||✓||
 |8. What additional features do you want in the machine?|It should count each stamped bottle|||✓|
 
-# Engineering Exploration
 ## Listing Objectives, Constraints, Functions
 ### 01. Objectives
 |Sl.No|List of objectives|User group|Write(Common, unique, contradictory)|
@@ -53,8 +52,7 @@
 |-----|-----------------|----------|------------------------------------|
 |01|Alert after each stamp|Pharma|Common|
 |02|Sense the bottle and stamp|Pharma|Common|
-
-                                                     PROBLEM DEFINITION
+ # PROBLEM DEFINITION
 
 Objective:
           Design an automatic stamping machine for small scale (bottle manufacturing)industry that is user friendly and safe to use. The machine should be compact and durable.
