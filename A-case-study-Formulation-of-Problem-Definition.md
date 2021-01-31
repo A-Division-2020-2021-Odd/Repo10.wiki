@@ -43,17 +43,3 @@
 |6. How many hours should it work per day?|It should work for 6 hours per day|||✓|
 |7. For how much money do you want the machine?|For up to ₹4500||✓||
 |8. What additional features do you want in the machine?|It should count each stamped bottle|||✓|
-
-### List of Objectives:
-1.  The stamp should be dark and clearly visible
-1.  It should be user friendly
-
-### List of Constraints:
-1.   It should be lightweight
-1.   It should be an open system
-1.   It should be 1.5x1.5x1.5 feet in size
-1.   It should be within ₹4500
-
-### List of Functions:
-1.   It should work for 6 hours per day
-1.   It should count each stamped bottle
